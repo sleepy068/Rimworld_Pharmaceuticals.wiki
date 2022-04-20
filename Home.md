@@ -865,7 +865,7 @@ Specific Drugs</p>
   mso-border-top-themecolor:accent2;border-left:none;border-bottom:solid #C0504D 1.0pt;
   mso-border-bottom-themecolor:accent2;border-right:none;padding:0cm 5.4pt 0cm 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;mso-yfti-cnfc:64'>-30%</p>
+  normal;mso-yfti-cnfc:64'>-50%</p>
   </td>
   <td width=132 valign=top style='width:99.2pt;border-top:solid #C0504D 1.0pt;
   mso-border-top-themecolor:accent2;border-left:none;border-bottom:solid #C0504D 1.0pt;
