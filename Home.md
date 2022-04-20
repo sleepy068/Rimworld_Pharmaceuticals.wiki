@@ -16,16 +16,16 @@ xmlns="http://www.w3.org/TR/REC-html40">
   <o:Template>Normal</o:Template>
   <o:LastAuthor>ethanbuik@outlook.com.au</o:LastAuthor>
   <o:Revision>2</o:Revision>
-  <o:TotalTime>976</o:TotalTime>
-  <o:Created>2022-04-20T08:15:00Z</o:Created>
-  <o:LastSaved>2022-04-20T08:15:00Z</o:LastSaved>
+  <o:TotalTime>937</o:TotalTime>
+  <o:Created>2022-04-20T08:19:00Z</o:Created>
+  <o:LastSaved>2022-04-20T08:19:00Z</o:LastSaved>
   <o:Pages>6</o:Pages>
   <o:Words>1025</o:Words>
-  <o:Characters>5847</o:Characters>
+  <o:Characters>5849</o:Characters>
   <o:Company>Grizli777</o:Company>
   <o:Lines>48</o:Lines>
   <o:Paragraphs>13</o:Paragraphs>
-  <o:CharactersWithSpaces>6859</o:CharactersWithSpaces>
+  <o:CharactersWithSpaces>6861</o:CharactersWithSpaces>
   <o:Version>12.00</o:Version>
  </o:DocumentProperties>
  <o:OfficeDocumentSettings>
@@ -705,7 +705,7 @@ table.LightList1OddRow
 	mso-tstyle-border-right-themecolor:text1;}
 </style>
 <![endif]--><!--[if gte mso 9]><xml>
- <o:shapedefaults v:ext="edit" spidmax="13314"/>
+ <o:shapedefaults v:ext="edit" spidmax="14338"/>
 </xml><![endif]--><!--[if gte mso 9]><xml>
  <o:shapelayout v:ext="edit">
   <o:idmap v:ext="edit" data="1"/>
@@ -865,7 +865,7 @@ Specific Drugs</p>
   mso-border-top-themecolor:accent2;border-left:none;border-bottom:solid #C0504D 1.0pt;
   mso-border-bottom-themecolor:accent2;border-right:none;padding:0cm 5.4pt 0cm 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal;mso-yfti-cnfc:64'>-50%</p>
+  normal;mso-yfti-cnfc:64'>-30%</p>
   </td>
   <td width=132 valign=top style='width:99.2pt;border-top:solid #C0504D 1.0pt;
   mso-border-top-themecolor:accent2;border-left:none;border-bottom:solid #C0504D 1.0pt;
@@ -3358,7 +3358,7 @@ style='mso-spacerun:yes'> </span></p>
   <td width=95 valign=top style='width:70.9pt;border:none;border-right:solid black 1.0pt;
   mso-border-right-themecolor:text1;padding:0cm 5.4pt 0cm 5.4pt'>
   <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-  normal'>-30%</p>
+  normal'>-50%</p>
   </td>
  </tr>
  <tr style='mso-yfti-irow:8'>
