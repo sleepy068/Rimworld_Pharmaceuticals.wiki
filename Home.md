@@ -4500,7 +4500,7 @@ class=GramE>)</span></u></b><br>
 Penicillium (Plant)(Harvest Yield: 6 Penicillium)(8 Days)(<span class=SpellE>Fert</span>
 Sense: 10% | <span class=SpellE>Fert</span> Require: 10%)<b style='mso-bidi-font-weight:
 normal'><u><br>
-</u></b>Hydroponics Only | Will die in light<b style='mso-bidi-font-weight:
+</u></b>Hydroponics Only<b style='mso-bidi-font-weight:
 normal'><u><o:p></o:p></u></b></p>
 
 <table class=LightList1 border=1 cellspacing=0 cellpadding=0 style='border-collapse:
